@@ -1,0 +1,6 @@
+CREATE TABLE estudiantes(
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nombre TEXT NOT NULL,
+    apellido TEXT NOT NULL,
+    edad INTEGER NOT NULL
+);
